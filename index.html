@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>صالون عنوان الأناقة الرجالي — Salon Anwan Al Anaqa</title>
+  <meta name="description" content="صالون عنوان الأناقة — قصات شعر رجالية، حلاقة وتصميم لحية في دبي. احجز أونلاين الآن." />
+  <meta property="og:title" content="صالون عنوان الأناقة — Salon Anwan Al Anaqa" />
+  <meta property="og:description" content="قصات شعر رجالية، حلاقة، تهذيب اللحية وخدمات تجميل في دبي. احجز عبر الإنترنت." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0f172a">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --accent:#C49A6C; /* warm gold */
+      --dark:#0f172a;
+      --muted:#6b7280;
+      --bg:#fbfbfd;
+      --card:#ffffff;
+      --glass: rgba(255,255,255,0.6);
+    }
+    /* Reset */
+    *{box-sizing:border-box}html,body{height:100%;margin:0;font-family:'Cairo', 'Montserrat', system-ui, -apple-system, 'Segoe UI', Roboto, Arial;background:var(--bg);color:var(--dark);-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+
+    /* Header */
+    header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:70px;height:70px;border-radius:14px;background:linear-gradient(135deg,#0b1220, #1f2937);color:white;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:22px}
+    .brand-info{line-height:1}
+    .brand-info .name{font-weight:700;font-size:18px}
+    .brand-info .tag{font-size:12px;color:var(--muted)}
+    nav{display:flex;gap:10px;align-items:center}
+    nav a{padding:8px 12px;border-radius:10px;font-weight:700}
+    .cta{background:var(--accent);color:white;padding:10px 14px;border-radius:12px;box-shadow:0 6px 18px rgba(196,154,108,0.15)}
+
+    /* Hero */
+    .hero{margin-top:22px;border-radius:16px;overflow:hidden;position:relative;background:#0f172a;color:white}
+    .hero .bg{background-image:url('https://images.unsplash.com/photo-1543163521-1bf539c55d7b?auto=format&fit=crop&w=1600&q=60');background-size:cover;background-position:center;filter:contrast(0.95);height:420px}
+    .hero .overlay{position:absolute;inset:0;background:linear-gradient(180deg, rgba(15,23,42,0.25), rgba(15,23,42,0.65));display:flex;align-items:center}
+    .hero .content{padding:36px;max-width:760px;margin-right:36px;animation:fadeUp .9s ease both}
+    .eyebrow{display:inline-block;background:rgba(255,255,255,0.06);padding:6px 10px;border-radius:999px;font-weight:700;margin-bottom:12px}
+    h1{margin:6px 0 10px;font-size:34px}
+    p.lead{margin:0;font-size:16px;color:rgba(255,255,255,0.92);line-height:1.65}
+    .hero-actions{display:flex;gap:12px;margin-top:18px;flex-wrap:wrap}
+    .btn{background:var(--card);color:var(--dark);padding:10px 14px;border-radius:12px;font-weight:700;display:inline-flex;align-items:center;gap:8px}
+    .btn.gold{background:linear-gradient(90deg,var(--accent),#b5804f);color:white}
+
+    /* Services */
+    .section{margin:36px 0}
+    .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+    .service{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 10px 30px rgba(2,6,23,0.06);display:flex;gap:12px;align-items:center;animation:fadeUp .8s ease both}
+    .service .icon{font-size:28px}
+    .service h3{margin:0;font-size:16px}
+    .service p{margin:6px 0 0;color:var(--muted);font-size:14px}
+
+    /* Contact + map */
+    .grid{display:grid;grid-template-columns:1fr 380px;gap:18px;align-items:start}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 8px 28px rgba(2,6,23,0.04)}
+    .contact-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+    .meta{color:var(--muted);font-size:14px}
+
+    /* Footer */
+    footer{margin-top:28px;padding:18px;text-align:center;color:var(--muted);font-size:14px}
+
+    /* Animations */
+    @keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+
+    /* Responsive */
+    @media (max-width:900px){.grid{grid-template-columns:1fr}.hero .content{margin:0;padding:24px}.hero .bg{height:360px}}
+    @media (max-width:520px){.hero .bg{height:320px}.logo{width:56px;height:56px}.brand-info .name{font-size:16px}}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">س</div>
+        <div class="brand-info">
+          <div class="name">صالون عنوان الأناقة</div>
+          <div class="tag">Gents Salon — Dubai</div>
+        </div>
+      </div>
+
+      <nav>
+        <a href="#services">الخدمات</a>
+        <a href="#contact">الموقع & الحجز</a>
+        <a class="cta" href="https://anwanalanaqa.waj.ai/en/booking/services?branch=6802e22&hl=en-IN" target="_blank">احجز الآن</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" aria-label="Hero - Salon">
+      <div class="bg" role="img" aria-hidden="true"></div>
+      <div class="overlay">
+        <div class="content" dir="rtl">
+          <div class="eyebrow">تجربة باربر فاخرة</div>
+          <h1>صالون عنوان الأناقة — قصات رجالية محترفة</h1>
+          <p class="lead">فريقنا يقدم قصات حديثة وكلاسيكية، تصميم لحية احترافي، وغسيل شعر بتقنيات مريحة — كل هذا في أجواء أنيقة وسط دبي.</p>
+
+          <div class="hero-actions">
+            <a class="btn gold" href="https://anwanalanaqa.waj.ai/en/booking/services?branch=6802e22&hl=en-IN" target="_blank">احجز أونلاين • Book Now</a>
+            <a class="btn" href="tel:+97100000">📞 اتصل • +971 00000</a>
+            <a class="btn" href="https://wa.me/97100000" target="_blank">💬 واتساب</a>
+            <a class="btn" href="https://maps.app.goo.gl/QVKiPT2ErsXPWcLF8?g_st=atm" target="_blank">📍 الموقع</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="section">
+      <h2 style="margin:0 0 14px">خدماتنا • Our Services</h2>
+      <div class="services">
+        <div class="service card">
+          <div class="icon">✂️</div>
+          <div>
+            <h3>قصات شعر احترافية</h3>
+            <p>تصاميم عصرية وكلاسيكية تناسب شخصيتك.</p>
+          </div>
+        </div>
+        <div class="service card">
+          <div class="icon">🪒</div>
+          <div>
+            <h3>حلاقة وتهيئة الشارب</h3>
+            <p>تشذيب دقيق لتفاصيل اللحية والشارب.</p>
+          </div>
+        </div>
+        <div class="service card">
+          <div class="icon">💆‍♂️</div>
+          <div>
+            <h3>غسيل وفرك فروة الرأس</h3>
+            <p>جلسة مريحة مع منتجات مختارة بعناية.</p>
+          </div>
+        </div>
+        <div class="service card">
+          <div class="icon">🎨</div>
+          <div>
+            <h3>تصفيف ومظهر نهائي</h3>
+            <p>تسريحة نهائية تبرز أناقتك قبل الخروج.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT + MAP -->
+    <section id="contact" class="section">
+     
